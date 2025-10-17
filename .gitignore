@@ -1,0 +1,56 @@
+# Dependency directories
+/vendor/
+/node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE specific files
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Local configuration
+/config/database.php
+/config/*.local.php
+
+# Logs
+*.log
+/storage/logs/*
+
+# Cache
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/views/
+
+# Testing
+/phpunit.xml
+.phpunit.result.cache
+
+# Composer
+composer.lock
+composer.phar
+
+# Optional npm debug log
+npm-debug.log
+
+# Optional REPL
+.php_history
+
+# Local development
+.phpunit.cache/
+.phpunit.result.cache
+
+# Optional: Uncomment if you use these
+# /public/storage
+# /storage/app/public/
+# /bootstrap/cache/
+# /resources/views/vendor/
+# /resources/lang/vendor/

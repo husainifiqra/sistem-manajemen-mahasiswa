@@ -1,0 +1,9 @@
+RewriteEngine On
+RewriteBase /UTS/
+
+# Jika file atau direktori yang diminta tidak ada
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Arahkan semua permintaan ke index.php
+RewriteRule ^(.*)$ index.php?$1 [L,QSA]
